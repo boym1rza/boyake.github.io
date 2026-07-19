@@ -134,3 +134,36 @@ footer p {
     font-size: 1.2rem;
     text-shadow: 0 0 10px #00ffff;
 }
+
+/* Dashboard – darslar kartochkalari */
+.lesson-card {
+    background: rgba(0, 0, 0, 0.75);
+    border: 2px solid #00ffff;
+    border-radius: 20px;
+    padding: 35px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.4s;
+    min-height: 180px;
+}
+
+.lesson-card:hover {
+    box-shadow: 0 0 40px #00ffff;
+    transform: translateY(-10px) scale(1.03);
+    border-color: #fff;
+}
+
+.lesson-title {
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+}
+
+.lesson-btn {
+    background: #00ffff;
+    border: none;
+    color: #000;
+    font-weight: 700;
+    border-radius: 50px;
+    padding: 10px 0;
+    box-shadow: 0 0 15px #00ffff;
+}
